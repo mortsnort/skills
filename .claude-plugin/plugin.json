@@ -1,0 +1,11 @@
+{
+  "name": "analysis-project-brief",
+  "version": "1.0.0",
+  "description": "Create professional Analysis Project Brief documents (.docx) for any analysis engagement — market research, data analytics, financial analysis, strategy work, etc.",
+  "author": {
+    "name": "Andy"
+  },
+  "skills": [
+    "./skills/analysis-project-brief"
+  ]
+}
