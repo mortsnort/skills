@@ -1,0 +1,11 @@
+{
+  "name": "md-project-brief",
+  "version": "1.0.0",
+  "description": "Create Analysis Project Brief documents in Markdown (.md) — no Word or third-party software required. Lightweight, portable project briefs for any analysis engagement.",
+  "author": {
+    "name": "Mort"
+  },
+  "skills": [
+    "./skills/md-project-brief"
+  ]
+}
